@@ -98,7 +98,7 @@ async function start() {
   $("free-only").onchange = (e) => { state.freeOnly = e.target.checked; render(); };
   $("search").oninput = (e) => { state.query = e.target.value; renderGrid(); };
   $("viewer").addEventListener("click", (e) => { if (e.target === $("viewer")) $("viewer").close(); });
-  // Shareable links: ?tab=Rangoli opens that collection, &free=1 shows free designs only.
+  // Shareable links: ?tab=Stickers opens that collection, &free=1 shows free designs only.
   const params = new URLSearchParams(location.search);
   if (data.collections.some((c) => c.name === params.get("tab"))) state.tab = params.get("tab");
   if (params.get("free") === "1") state.freeOnly = $("free-only").checked = true;

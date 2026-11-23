@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Eksoch Art Gallery",
   "short_name": "Eksoch Art",
-  "description": "Illustrations, henna designs, rangoli and stickers from India and beyond. Download free designs and find the full packs on Etsy.",
+  "description": "Illustrations, henna designs and stickers from India and beyond. Download free designs and find the full packs on Etsy.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -72,11 +72,11 @@
       "label": "2 \u00b7 Henna"
     },
     {
-      "src": "screenshots/wide-3-rangoli.webp",
+      "src": "screenshots/wide-3-stickers.webp",
       "sizes": "1280x800",
       "type": "image/webp",
       "form_factor": "wide",
-      "label": "3 \u00b7 Rangoli"
+      "label": "3 \u00b7 Stickers"
     }
   ]
 }
