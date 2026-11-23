@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Eksoch Art Gallery</title>
+  <meta name="description" content="Illustrations, henna designs, rangoli and stickers from India and beyond. Download free designs and find the full packs on Etsy.">
+  <meta name="theme-color" content="#7a2e2a">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon-192.png" alt="" width="40" height="40">
+      <div>
+        <h1>Eksoch Art Gallery</h1>
+        <p>Illustrations, henna, rangoli &amp; stickers from India and beyond</p>
+      </div>
+    </div>
+    <a class="btn primary" id="shop-link" target="_blank" rel="noopener">Visit Etsy shop</a>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Collections"></nav>
+
+  <section class="toolbar">
+    <label class="toggle"><input type="checkbox" id="free-only"> Free designs only</label>
+    <input type="search" id="search" placeholder="Search designs, e.g. chinar, lotus" aria-label="Search designs">
+  </section>
+
+  <section id="pack-banner" class="banner" hidden></section>
+
+  <main id="grid" class="grid" aria-live="polite"></main>
+  <p id="empty" class="empty" hidden>No designs match your search.</p>
+
+  <footer>
+    <p>Designs © eksochanalytics. Free designs are for personal use.
+      <a href="privacy.html">Privacy</a></p>
+  </footer>
+
+  <dialog id="viewer">
+    <form method="dialog"><button class="close" aria-label="Close">✕</button></form>
+    <img id="v-img" alt="">
+    <div class="v-body">
+      <h2 id="v-title"></h2>
+      <p id="v-note"></p>
+      <div id="v-actions" class="actions"></div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

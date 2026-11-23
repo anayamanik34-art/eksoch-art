@@ -1,0 +1,421 @@
+{
+ "shop_url": "https://eksochanalytics.etsy.com",
+ "collections": [
+  {
+   "name": "Kashmir Illustrations",
+   "description": "Ten scenes of Kashmiri life: shikaras, chinars, kahwa and more.",
+   "buy_url": "https://www.etsy.com/listing/4622879609",
+   "items": [
+    {
+     "title": "01 · Shikara on Dal Lake",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-01-Shikara-on-Dal-Lake.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-01-Shikara-on-Dal-Lake.webp",
+     "free": {
+      "url": "free/kashmir-illustrations/Kashmir-Illustration-01-Shikara-on-Dal-Lake.png",
+      "name": "Kashmir-Illustration-01-Shikara-on-Dal-Lake.png",
+      "label": "PNG, 4800×6000 px, 0.6 MB"
+     }
+    },
+    {
+     "title": "02 · Chinar in Autumn",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-02-Chinar-in-Autumn.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-02-Chinar-in-Autumn.webp",
+     "free": {
+      "url": "free/kashmir-illustrations/Kashmir-Illustration-02-Chinar-in-Autumn.png",
+      "name": "Kashmir-Illustration-02-Chinar-in-Autumn.png",
+      "label": "PNG, 4800×6000 px, 0.7 MB"
+     }
+    },
+    {
+     "title": "03 · Pheran and Kangri",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-03-Pheran-and-Kangri.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-03-Pheran-and-Kangri.webp",
+     "free": null
+    },
+    {
+     "title": "04 · Samovar and Kahwa",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-04-Samovar-and-Kahwa.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-04-Samovar-and-Kahwa.webp",
+     "free": null
+    },
+    {
+     "title": "05 · Wazwan",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-05-Wazwan.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-05-Wazwan.webp",
+     "free": null
+    },
+    {
+     "title": "06 · Kani Shawl",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-06-Kani-Shawl.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-06-Kani-Shawl.webp",
+     "free": null
+    },
+    {
+     "title": "07 · Houseboat at Dusk",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-07-Houseboat-at-Dusk.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-07-Houseboat-at-Dusk.webp",
+     "free": null
+    },
+    {
+     "title": "08 · Papier Mache",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-08-Papier-Mache.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-08-Papier-Mache.webp",
+     "free": null
+    },
+    {
+     "title": "09 · Saffron of Pampore",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-09-Saffron-of-Pampore.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-09-Saffron-of-Pampore.webp",
+     "free": null
+    },
+    {
+     "title": "10 · Khatamband Ceiling",
+     "thumb": "t/kashmir-illustrations/Kashmir-Illustration-10-Khatamband-Ceiling.webp",
+     "preview": "p/kashmir-illustrations/Kashmir-Illustration-10-Khatamband-Ceiling.webp",
+     "free": null
+    }
+   ]
+  },
+  {
+   "name": "Kashmiri Henna",
+   "description": "Mehndi designs drawn from Kashmiri motifs.",
+   "buy_url": "https://www.etsy.com/listing/4622894411",
+   "items": [
+    {
+     "title": "01 · Chinar Mandala",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-01-Chinar-Mandala.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-01-Chinar-Mandala.webp",
+     "free": {
+      "url": "free/kashmiri-henna/Kashmiri-Henna-01-Chinar-Mandala.png",
+      "name": "Kashmiri-Henna-01-Chinar-Mandala.png",
+      "label": "PNG, 4800×6000 px, 1.4 MB"
+     }
+    },
+    {
+     "title": "02 · Paisley Buta",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-02-Paisley-Buta.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-02-Paisley-Buta.webp",
+     "free": {
+      "url": "free/kashmiri-henna/Kashmiri-Henna-02-Paisley-Buta.png",
+      "name": "Kashmiri-Henna-02-Paisley-Buta.png",
+      "label": "PNG, 4800×6000 px, 1.5 MB"
+     }
+    },
+    {
+     "title": "03 · Lotus of Dal Lake",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-03-Lotus-of-Dal-Lake.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-03-Lotus-of-Dal-Lake.webp",
+     "free": null
+    },
+    {
+     "title": "04 · Saffron Crocus Vine",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-04-Saffron-Crocus-Vine.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-04-Saffron-Crocus-Vine.webp",
+     "free": null
+    },
+    {
+     "title": "05 · Khatamband Star",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-05-Khatamband-Star.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-05-Khatamband-Star.webp",
+     "free": null
+    },
+    {
+     "title": "06 · Tilla Wrist Cuff",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-06-Tilla-Wrist-Cuff.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-06-Tilla-Wrist-Cuff.webp",
+     "free": null
+    },
+    {
+     "title": "07 · Almond Blossom",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-07-Almond-Blossom.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-07-Almond-Blossom.webp",
+     "free": null
+    },
+    {
+     "title": "08 · Shikara Oars",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-08-Shikara-Oars.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-08-Shikara-Oars.webp",
+     "free": null
+    },
+    {
+     "title": "09 · Tulips in a Mehrab",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-09-Tulips-in-a-Mehrab.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-09-Tulips-in-a-Mehrab.webp",
+     "free": null
+    },
+    {
+     "title": "10 · Bridal Palm",
+     "thumb": "t/kashmiri-henna/Kashmiri-Henna-10-Bridal-Palm.webp",
+     "preview": "p/kashmiri-henna/Kashmiri-Henna-10-Bridal-Palm.webp",
+     "free": null
+    }
+   ]
+  },
+  {
+   "name": "Rangoli",
+   "description": "Circular rangoli patterns inspired by the valley.",
+   "buy_url": "",
+   "items": [
+    {
+     "title": "01 · Chinar Autumn",
+     "thumb": "t/rangoli/01-chinar-autumn.webp",
+     "preview": "p/rangoli/01-chinar-autumn.webp",
+     "free": {
+      "url": "free/rangoli/01-chinar-autumn.png",
+      "name": "01-chinar-autumn.png",
+      "label": "PNG, 3000×3000 px, 1.0 MB"
+     }
+    },
+    {
+     "title": "02 · Lotus Pamposh",
+     "thumb": "t/rangoli/02-lotus-pamposh.webp",
+     "preview": "p/rangoli/02-lotus-pamposh.webp",
+     "free": {
+      "url": "free/rangoli/02-lotus-pamposh.png",
+      "name": "02-lotus-pamposh.png",
+      "label": "PNG, 3000×3000 px, 0.9 MB"
+     }
+    },
+    {
+     "title": "03 · Saffron Wheel",
+     "thumb": "t/rangoli/03-saffron-wheel.webp",
+     "preview": "p/rangoli/03-saffron-wheel.webp",
+     "free": null
+    },
+    {
+     "title": "04 · Paisley Ring",
+     "thumb": "t/rangoli/04-paisley-ring.webp",
+     "preview": "p/rangoli/04-paisley-ring.webp",
+     "free": null
+    },
+    {
+     "title": "05 · Khatamband Star",
+     "thumb": "t/rangoli/05-khatamband-star.webp",
+     "preview": "p/rangoli/05-khatamband-star.webp",
+     "free": null
+    },
+    {
+     "title": "06 · Tulip Circle",
+     "thumb": "t/rangoli/06-tulip-circle.webp",
+     "preview": "p/rangoli/06-tulip-circle.webp",
+     "free": null
+    },
+    {
+     "title": "07 · Shikara Dal",
+     "thumb": "t/rangoli/07-shikara-dal.webp",
+     "preview": "p/rangoli/07-shikara-dal.webp",
+     "free": null
+    },
+    {
+     "title": "08 · Samovar",
+     "thumb": "t/rangoli/08-samovar.webp",
+     "preview": "p/rangoli/08-samovar.webp",
+     "free": null
+    },
+    {
+     "title": "09 · Almond Blossom",
+     "thumb": "t/rangoli/09-almond-blossom.webp",
+     "preview": "p/rangoli/09-almond-blossom.webp",
+     "free": null
+    },
+    {
+     "title": "10 · Shawl Medallion",
+     "thumb": "t/rangoli/10-shawl-medallion.webp",
+     "preview": "p/rangoli/10-shawl-medallion.webp",
+     "free": null
+    }
+   ]
+  },
+  {
+   "name": "Stickers",
+   "description": "Print-then-cut stickers from the Kashmir bundle.",
+   "buy_url": "https://www.etsy.com/listing/4623541426",
+   "items": [
+    {
+     "title": "01 · Dal Lake",
+     "thumb": "t/stickers/Sticker-01-Dal-Lake.webp",
+     "preview": "p/stickers/Sticker-01-Dal-Lake.webp",
+     "free": {
+      "url": "free/stickers/Sticker-01-Dal-Lake.png",
+      "name": "Sticker-01-Dal-Lake.png",
+      "label": "PNG, 642×642 px, 0.1 MB"
+     }
+    },
+    {
+     "title": "02 · Chinar",
+     "thumb": "t/stickers/Sticker-02-Chinar.webp",
+     "preview": "p/stickers/Sticker-02-Chinar.webp",
+     "free": {
+      "url": "free/stickers/Sticker-02-Chinar.png",
+      "name": "Sticker-02-Chinar.png",
+      "label": "PNG, 642×642 px, 0.1 MB"
+     }
+    },
+    {
+     "title": "03 · Pheran",
+     "thumb": "t/stickers/Sticker-03-Pheran.webp",
+     "preview": "p/stickers/Sticker-03-Pheran.webp",
+     "free": {
+      "url": "free/stickers/Sticker-03-Pheran.png",
+      "name": "Sticker-03-Pheran.png",
+      "label": "PNG, 642×642 px, 0.1 MB"
+     }
+    },
+    {
+     "title": "04 · Kahwa",
+     "thumb": "t/stickers/Sticker-04-Kahwa.webp",
+     "preview": "p/stickers/Sticker-04-Kahwa.webp",
+     "free": {
+      "url": "free/stickers/Sticker-04-Kahwa.png",
+      "name": "Sticker-04-Kahwa.png",
+      "label": "PNG, 642×642 px, 0.1 MB"
+     }
+    },
+    {
+     "title": "05 · Wazwan",
+     "thumb": "t/stickers/Sticker-05-Wazwan.webp",
+     "preview": "p/stickers/Sticker-05-Wazwan.webp",
+     "free": null
+    },
+    {
+     "title": "06 · Kani Shawl",
+     "thumb": "t/stickers/Sticker-06-Kani-Shawl.webp",
+     "preview": "p/stickers/Sticker-06-Kani-Shawl.webp",
+     "free": null
+    },
+    {
+     "title": "07 · Houseboat",
+     "thumb": "t/stickers/Sticker-07-Houseboat.webp",
+     "preview": "p/stickers/Sticker-07-Houseboat.webp",
+     "free": null
+    },
+    {
+     "title": "08 · Papier Mache",
+     "thumb": "t/stickers/Sticker-08-Papier-Mache.webp",
+     "preview": "p/stickers/Sticker-08-Papier-Mache.webp",
+     "free": null
+    },
+    {
+     "title": "09 · Saffron",
+     "thumb": "t/stickers/Sticker-09-Saffron.webp",
+     "preview": "p/stickers/Sticker-09-Saffron.webp",
+     "free": null
+    },
+    {
+     "title": "10 · Khatamband",
+     "thumb": "t/stickers/Sticker-10-Khatamband.webp",
+     "preview": "p/stickers/Sticker-10-Khatamband.webp",
+     "free": null
+    },
+    {
+     "title": "11 · Badge Salaam",
+     "thumb": "t/stickers/Sticker-11-Badge-Salaam.webp",
+     "preview": "p/stickers/Sticker-11-Badge-Salaam.webp",
+     "free": null
+    },
+    {
+     "title": "12 · Badge Lakes",
+     "thumb": "t/stickers/Sticker-12-Badge-Lakes.webp",
+     "preview": "p/stickers/Sticker-12-Badge-Lakes.webp",
+     "free": null
+    },
+    {
+     "title": "13 · Dal Lake",
+     "thumb": "t/stickers/Sticker-13-Dal-Lake.webp",
+     "preview": "p/stickers/Sticker-13-Dal-Lake.webp",
+     "free": null
+    },
+    {
+     "title": "14 · Gulmarg",
+     "thumb": "t/stickers/Sticker-14-Gulmarg.webp",
+     "preview": "p/stickers/Sticker-14-Gulmarg.webp",
+     "free": null
+    },
+    {
+     "title": "15 · Pahalgam",
+     "thumb": "t/stickers/Sticker-15-Pahalgam.webp",
+     "preview": "p/stickers/Sticker-15-Pahalgam.webp",
+     "free": null
+    },
+    {
+     "title": "16 · Sonamarg",
+     "thumb": "t/stickers/Sticker-16-Sonamarg.webp",
+     "preview": "p/stickers/Sticker-16-Sonamarg.webp",
+     "free": null
+    },
+    {
+     "title": "17 · Srinagar",
+     "thumb": "t/stickers/Sticker-17-Srinagar.webp",
+     "preview": "p/stickers/Sticker-17-Srinagar.webp",
+     "free": null
+    },
+    {
+     "title": "18 · Kahwa Time",
+     "thumb": "t/stickers/Sticker-18-Kahwa-time.webp",
+     "preview": "p/stickers/Sticker-18-Kahwa-time.webp",
+     "free": null
+    },
+    {
+     "title": "19 · Travel Day",
+     "thumb": "t/stickers/Sticker-19-Travel-day.webp",
+     "preview": "p/stickers/Sticker-19-Travel-day.webp",
+     "free": null
+    },
+    {
+     "title": "20 · Packed",
+     "thumb": "t/stickers/Sticker-20-Packed.webp",
+     "preview": "p/stickers/Sticker-20-Packed.webp",
+     "free": null
+    },
+    {
+     "title": "21 · Must See",
+     "thumb": "t/stickers/Sticker-21-Must-see.webp",
+     "preview": "p/stickers/Sticker-21-Must-see.webp",
+     "free": null
+    },
+    {
+     "title": "22 · Must Eat",
+     "thumb": "t/stickers/Sticker-22-Must-eat.webp",
+     "preview": "p/stickers/Sticker-22-Must-eat.webp",
+     "free": null
+    },
+    {
+     "title": "23 · Memories",
+     "thumb": "t/stickers/Sticker-23-Memories.webp",
+     "preview": "p/stickers/Sticker-23-Memories.webp",
+     "free": null
+    },
+    {
+     "title": "24 · Shukriya",
+     "thumb": "t/stickers/Sticker-24-Shukriya.webp",
+     "preview": "p/stickers/Sticker-24-Shukriya.webp",
+     "free": null
+    },
+    {
+     "title": "25 · Chinar Season",
+     "thumb": "t/stickers/Sticker-25-Chinar-season.webp",
+     "preview": "p/stickers/Sticker-25-Chinar-season.webp",
+     "free": null
+    },
+    {
+     "title": "26 · Saffron",
+     "thumb": "t/stickers/Sticker-26-Saffron.webp",
+     "preview": "p/stickers/Sticker-26-Saffron.webp",
+     "free": null
+    },
+    {
+     "title": "27 · Wanderlust",
+     "thumb": "t/stickers/Sticker-27-Wanderlust.webp",
+     "preview": "p/stickers/Sticker-27-Wanderlust.webp",
+     "free": null
+    },
+    {
+     "title": "28 · Home Soon",
+     "thumb": "t/stickers/Sticker-28-Home-soon.webp",
+     "preview": "p/stickers/Sticker-28-Home-soon.webp",
+     "free": null
+    }
+   ]
+  }
+ ]
+}
