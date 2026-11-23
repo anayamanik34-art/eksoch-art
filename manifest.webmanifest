@@ -41,5 +41,42 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "screenshots": [
+    {
+      "src": "screenshots/narrow-1-all.webp",
+      "sizes": "540x960",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "1 \u00b7 All"
+    },
+    {
+      "src": "screenshots/narrow-2-free.webp",
+      "sizes": "540x960",
+      "type": "image/webp",
+      "form_factor": "narrow",
+      "label": "2 \u00b7 Free"
+    },
+    {
+      "src": "screenshots/wide-1-all.webp",
+      "sizes": "1280x800",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "1 \u00b7 All"
+    },
+    {
+      "src": "screenshots/wide-2-henna.webp",
+      "sizes": "1280x800",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "2 \u00b7 Henna"
+    },
+    {
+      "src": "screenshots/wide-3-rangoli.webp",
+      "sizes": "1280x800",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "3 \u00b7 Rangoli"
+    }
   ]
 }
