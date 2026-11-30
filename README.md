@@ -9,15 +9,14 @@ An installable gallery of illustrations, henna designs and stickers from India a
 ## Features
 
 - 🎨 **Browse designs** by collection: illustrations, henna and stickers
-- - 🆓 **Free designs** filter for personal-use downloads
-  - - 🔍 **Search**, e.g. chinar, lotus
-    - - 📱 **Installable web app (PWA)** that works offline
-     
-      - ## Built with
-     
-      - JavaScript, HTML and CSS · gallery catalogue in `data.json` · service worker · hosted on GitHub Pages
-     
-      - ---
+- 🆓 **Free designs** filter for personal-use downloads
+- 🔍 **Search**, e.g. chinar, lotus
+- 📱 **Installable web app (PWA)** that works offline
 
-      Designs © Eksoch Analytics. Free designs are for personal use only.
-      
+## Built with
+
+JavaScript, HTML and CSS · gallery catalogue in `data.json` · service worker · hosted on GitHub Pages
+
+---
+
+Designs © Eksoch Analytics. Free designs are for personal use only.
