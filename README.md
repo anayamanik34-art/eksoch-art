@@ -28,3 +28,7 @@ The gallery and mobile layouts are shown in [wide view](screenshots/wide-1-all.w
 ## Business value
 
 A searchable, installable gallery makes a growing creative catalogue easier to explore and helps visitors move from free personal-use designs to the shop when they want more.
+
+## Use the app
+
+Open the live app above in a browser. Use the browser's install option to add the PWA to a supported device; its service worker enables offline browsing.
