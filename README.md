@@ -20,3 +20,11 @@ JavaScript, HTML and CSS · gallery catalogue in `data.json` · service worker �
 ---
 
 Designs © Eksoch Analytics. Free designs are for personal use only.
+
+## Screenshots
+
+The gallery and mobile layouts are shown in [wide view](screenshots/wide-1-all.webp) and [narrow view](screenshots/narrow-1-all.webp).
+
+## Business value
+
+A searchable, installable gallery makes a growing creative catalogue easier to explore and helps visitors move from free personal-use designs to the shop when they want more.
